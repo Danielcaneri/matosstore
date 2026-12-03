@@ -1,0 +1,8 @@
+MATOS STORE - Edição de Natal (tudo numa pasta só)
+
+Suba TODOS os arquivos desta pasta, juntos, na raiz do repositório (GitHub) -> depois importe no Vercel
+(Framework: Other, sem build). O arquivo principal é o index.html.
+
+- Botões do topo: Azul | Roxo (tema) e 🎄 Natal (liga/desliga toda a decoração de Natal). Tudo fica salvo.
+- Botão de excluir produto: lixeira no cartão do produto e dentro da tela de editar.
+- Vendas/produtos ficam no navegador (localStorage) com cópia de segurança. Use "Exportar dados" para backup.
